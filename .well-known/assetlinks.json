@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ca.joshuamc.basic_bible",
+      "sha256_cert_fingerprints": [
+        "48:84:6B:2E:DC:5A:CC:F3:9C:0E:6B:31:CD:68:1D:95:50:03:9B:F5:75:BB:EA:F4:DE:5B:5C:FD:3E:94:CF:21"
+      ]
+    }
+  }
+]
